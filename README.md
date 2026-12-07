@@ -6,7 +6,6 @@ Chương trình mô phỏng các thông báo lỗi Windows bằng Python.
 
 - Tổng số thông báo tối đa: 250
 - Thời gian giữa các lần tạo: 650 ms
-- Số loại nội dung lỗi: 25, chọn ngẫu nhiên
 - Giao diện chính: Tkinter, kích thước 430 × 430
 - Hộp thoại lỗi: Windows MessageBoxW
 - Giới hạn số hộp thoại đang mở: 120
