@@ -31,7 +31,7 @@ Chương trình mô phỏng các thông báo lỗi Windows bằng Python.
 
 ## Chạy chương trình
 
-Yêu cầu Windows và Python 3.
+Yêu cầu Windows và Python 3 trở lên.
 
 ```powershell
 py error_simulator.py
@@ -40,3 +40,6 @@ py error_simulator.py
 ## Lưu ý
 
 Đây là mô phỏng giao diện, không phải thông báo lỗi hệ thống thật. Việc mở nhiều hộp thoại có thể gây khó thao tác trên Windows. Chương trình giới hạn tối đa 120 hộp thoại đang mở và sẽ chờ người dùng đóng bớt trước khi tạo thêm.
+## Link tải python
+
+https://www.python.org/downloads/
